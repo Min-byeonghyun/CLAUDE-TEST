@@ -1,10 +1,7 @@
 {
   "permissions": {
-    "allow": [
-      "Bash(cd:*)",
-      "Bash(head:*)",
-      "Bash(tail:*)",
-      "Bash(sleep 5:*)"
-    ]
-  }
+    "allow": ["WebSearch", "WebFetch", "Bash", "mcp__playwright"]
+  },
+  "enabledMcpjsonServers": ["playwright"],
+  "enableAllProjectMcpServers": true
 }
