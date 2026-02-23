@@ -3,7 +3,7 @@ import { Separator } from "@/components/ui/separator";
 
 export function Footer() {
   return (
-    <footer className="border-t border-border/40">
+    <footer className="flex justify-center border-t border-border/40">
       <div className="container max-w-screen-2xl py-8">
         <Separator className="mb-8" />
         <div className="flex flex-col md:flex-row justify-between items-center gap-4 text-sm text-muted-foreground">

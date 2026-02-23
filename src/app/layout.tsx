@@ -40,7 +40,7 @@ export default function RootLayout({
           disableTransitionOnChange
         >
           <Header />
-          <main className="flex-1">{children}</main>
+          <main className="flex-1 w-full max-w-screen-2xl mx-auto">{children}</main>
           <Footer />
         </ThemeProvider>
       </body>
